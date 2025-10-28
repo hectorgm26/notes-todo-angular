@@ -1,0 +1,16 @@
+<article class="note-card">
+    <input 
+        type="text" 
+        class="card-title" 
+        [value]="note?.title" 
+        (input)="updateTitle(note?.id, $event)"
+    >
+    <!-- El evento input se dispara cada vez que el usuario escribe algo en el campo de texto -->
+    <!-- El objeto $event contiene toda la la info del evento del input, es decir, el cambio que se ha producido en el input y su valor, necesario para actualizar el título de la nota -->
+    
+    <input
+        type="checkbox"
+        [checked]="note?.marked"
+        (input)="updateMarked(note?.id)"
+    >
+</article>

@@ -1,0 +1,13 @@
+<form class="note-form" (ngSubmit)="handleSubmit()">
+    <input 
+        type="text" 
+        class="note-title" 
+        placeholder="Nueva Tarea" 
+        name="new-note"
+        [(ngModel)]="noteTitle"
+    > <!-- El ngModel enlaza el valor del input con la propiedad noteTitle del componente de forma bidireccional -->
+    <!-- Hace lo mismo que value, pero de forma reactiva -->
+     
+    <button class="create-btn">+</button>
+
+</form>

@@ -1,0 +1,38 @@
+PRIMERO REGISTRARSE, LUEGO CREAR LA FAKE API EN https://app.beeceptor.com/, HACER UN GET, Y DE ALLI HACER LA MOCK RULE
+
+GET /api/notes
+
+RESPONSE BODY:
+
+[
+  {
+    "id": "1",
+    "title": "Cita con el medico",
+    "marked": false
+  },
+  {
+    "id": "2",
+    "title": "Contraseña del WIFI",
+    "marked": true
+  }
+]
+
+POST /api/notes
+
+RESPONSE BODY:
+
+{
+  "id": "{{uuid()}}",
+  "title": "{{body.title}}",
+  "marked": false
+}
+
+GET BY ID /api/notes/:id
+
+RESPONSE BODY
+
+{
+  "id": "{{params.id}}",
+  "title": "Cita con el medico",
+  "marked": false
+}
